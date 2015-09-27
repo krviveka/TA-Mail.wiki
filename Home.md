@@ -24,9 +24,6 @@ Provides interface to Mail programs such as Gmail - to help auto-evaluate and pr
 
 * The script can easily be modified to meet most requirements
 
-
-
-
 # Additional packages required
 ```
 #!perl
