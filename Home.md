@@ -4,6 +4,7 @@ Provides interface to Mail programs such as Gmail - to help auto-evaluate and pr
 
 # How to run
 
+* This script uses IMAP to access gmail - enable this in Gmail using Settings -> Forwarding and POP/IMAP -> Enable IMAP
 * Just install Perl in your machine (which is most likely already present if it's a UNIX machine).
 * Install the required packages - again trivial task
 * Download the file (download_mail.pl)
